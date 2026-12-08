@@ -1,0 +1,53 @@
+/* =========================
+   4. STATISTICS
+========================= */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: var(--secondary-bg);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 35px 15px;
+  margin-bottom: 70px;
+  text-align: center;
+}
+
+.stat-item {
+  border-right: 1px solid var(--border);
+}
+
+.stat-item:last-child {
+  border: none;
+}
+
+.stat-item h2 {
+  font-size: 32px;
+  color: var(--primary);
+}
+
+.stat-item p {
+  font-size: 11px;
+  color: var(--text);
+}
+
+@media (max-width: 768px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .stat-item:nth-child(2) {
+    border-right: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .stats {
+    padding: 25px 10px;
+  }
+
+  .stat-item h2 {
+    font-size: 25px;
+  }
+}
